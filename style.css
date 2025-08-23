@@ -16,14 +16,10 @@ body {
 
 .header-layout-left {
     display:flex;
-    flex-direction: row;
-    justify-content: flex-start;
 }
 
 .header-layout-right {
     display:flex;
-    flex-direction:row;
-    /* justify-content: flex-end; */
 }
 
 .introduction {
@@ -46,7 +42,7 @@ main {
     padding: 20px;
 }
 
-.a1 {
+.destination-group {
     display:flex;
     justify-content: space-around;
     margin: 2px;
@@ -54,13 +50,13 @@ main {
     padding: 10px;
 }
 
-.a2{
+.des-img{
     display:flex;
     justify-content: space-around;
     background-color:cornsilk;
 }
 
-.a22{
+.des{
     background-color:beige;
     margin:0px;
 }
@@ -72,7 +68,7 @@ main {
     justify-content:space-between;
 
 }
-.container{
+.food{
     background-color: aquamarine;
 }
 
@@ -102,7 +98,7 @@ img {
     border-radius: 10px;
 }
 
-.container2{
+.nature-background{
     background-color:lavender
 }
 
@@ -120,7 +116,7 @@ footer {
 
 
 
-.container3{
+.culture-group{
     display:flex;
     flex-direction: row;
     justify-content:space-around;
@@ -129,9 +125,9 @@ footer {
 
 .button1{
     background-color: white;
-    border-radius: 20px;
+    border-radius: 40px;
     padding: 10px;
-    width: 130px;
+    width: 100px;
     height: 35px;
     margin-bottom: 30px;
     margin: 30px
